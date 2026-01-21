@@ -20,9 +20,12 @@ export default function LandingPage() {
             <a href="#pricing" className="hover:text-primary transition-colors">Pricing</a>
           </div>
           <div className="flex items-center gap-4">
-            <Link href="/app">
+            <Link href="/login">
+              <span className="text-sm font-medium hover:text-primary transition-colors cursor-pointer">Sign In</span>
+            </Link>
+            <Link href="/register">
               <button className="hidden md:inline-flex h-9 items-center justify-center rounded-full bg-primary px-6 text-sm font-medium text-white shadow transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring">
-                Try Prototype
+                Get Started
               </button>
             </Link>
           </div>
@@ -67,15 +70,17 @@ export default function LandingPage() {
                   transition={{ duration: 0.5, delay: 0.3 }}
                   className="flex flex-col gap-4 min-[400px]:flex-row"
                 >
-                  <Link href="/app">
+                  <Link href="/register">
                     <button className="h-12 px-8 rounded-full bg-foreground text-background font-medium hover:bg-foreground/90 transition-all flex items-center justify-center gap-2">
                       <Smartphone className="w-4 h-4" />
-                      Launch Web App
+                      Get Started
                     </button>
                   </Link>
-                  <button className="h-12 px-8 rounded-full border border-input bg-background hover:bg-accent/10 hover:text-accent-foreground transition-all font-medium">
-                    Learn More
-                  </button>
+                  <Link href="/login">
+                    <button className="h-12 px-8 rounded-full border border-input bg-background hover:bg-accent/10 hover:text-accent-foreground transition-all font-medium">
+                      Member Sign In
+                    </button>
+                  </Link>
                 </motion.div>
                 
                 <div className="pt-8 flex items-center gap-4 text-sm text-muted-foreground">
@@ -213,9 +218,9 @@ export default function LandingPage() {
             <p className="text-primary-foreground/80 max-w-xl mx-auto mb-10 text-lg">
               Join thousands of users who sleep better knowing Morrow is watching out for them.
             </p>
-            <Link href="/app">
+            <Link href="/register">
               <button className="h-14 px-10 rounded-full bg-white text-primary font-bold text-lg hover:bg-white/90 transition-all shadow-xl hover:shadow-2xl transform hover:-translate-y-1">
-                Try the Prototype
+                Create Free Account
               </button>
             </Link>
           </div>
